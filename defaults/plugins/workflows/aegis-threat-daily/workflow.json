@@ -1,0 +1,37 @@
+{
+  "name": "aegis-threat-daily",
+  "nameCn": "每日情报同步与资产匹配",
+  "description": "直接采集漏洞公告和安全报道。仅用近30天漏洞数据匹配资产清单，生成待核实线索。",
+  "start": "sync",
+  "nodes": [
+    {
+      "id": "sync",
+      "type": "python",
+      "description": "直采漏洞公告和安全报道 · 分来源校验与增量入库",
+      "code": "from aegis_scenes.threat_intelligence import scheduled_step\nresult=scheduled_step('sync')\noutputs['sync_result']=result\nprint(f\"采集 {result['fetched']} 条；新增 {result['added']} 条，更新 {result['updated']} 条\")\nfor source,state in result['sources'].items():\n    print(f\"{source}：采集 {state['count']} 条，新增 {state['added']} 条，更新 {state['updated']} 条\" + (f\"；{state['error']}\" if state['error'] else ''))\nif result['partial']: print('部分来源采集未完整；保留历史情报，继续匹配现有情报。')"
+    },
+    {
+      "id": "match",
+      "type": "python",
+      "description": "匹配近30天漏洞公告与资产产品版本",
+      "code": "from aegis_scenes.threat_intelligence import scheduled_step\nresult=scheduled_step('match')\noutputs['match_result']=result\nprint('新增或更新待核实线索：'+str(result['count'])+' 条；未自动登记漏洞')"
+    }
+  ],
+  "edges": [
+    {
+      "from": "sync",
+      "to": "match",
+      "mapping": {
+        "sync_result": "sync_result"
+      }
+    }
+  ],
+  "metadata": {
+    "node_timeout_s": 300,
+    "sampleInputs": {},
+    "runtime": {
+      "strict_edge_mapping": true,
+      "dataflow_mode": "vertex_cache"
+    }
+  }
+}

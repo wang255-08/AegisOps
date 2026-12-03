@@ -1,0 +1,9 @@
+{
+  "hash": "9759420a329f94f3",
+  "builtAt": 1795621528844,
+  "status": "ready",
+  "error": null,
+  "runtime": "webui_page",
+  "runtimeVersion": 1,
+  "sdkImport": "@aegisops/webui-contract-sdk"
+}

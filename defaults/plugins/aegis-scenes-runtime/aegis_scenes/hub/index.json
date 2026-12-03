@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "hub.index.v1",
+  "plugins": [
+    {
+      "id": "tdp_ai",
+      "type": "webui",
+      "name": "态势感知 AI 研判",
+      "nameCn": "态势感知 AI 研判",
+      "description": "面向 TDP 的告警聚合、AI 研判与处置，包含独立演示环境。",
+      "descriptionCn": "面向 TDP 的告警聚合、AI 研判与处置，包含独立演示环境。",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "security-reporting"
+      ],
+      "trust": "community",
+      "riskLevel": "medium",
+      "manifestPath": "plugins/webuis/tdp_ai/manifest.json"
+    },
+    {
+      "id": "tdp-ai-scene",
+      "type": "component",
+      "name": "态势感知 AI 研判",
+      "nameCn": "态势感知 AI 研判",
+      "description": "面向 TDP 的告警聚合、AI 研判与处置，包含独立演示环境。",
+      "descriptionCn": "面向 TDP 的告警聚合、AI 研判与处置，包含独立演示环境。",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "security-reporting"
+      ],
+      "trust": "community",
+      "riskLevel": "medium",
+      "manifestPath": "plugins/components/tdp-ai-scene/manifest.json"
+    },
+    {
+      "id": "vuln_ops",
+      "type": "webui",
+      "name": "漏洞运营",
+      "nameCn": "漏洞运营",
+      "description": "漏洞台账、资产目录、整改复测、成员权限与操作审计。",
+      "descriptionCn": "漏洞台账、资产目录、整改复测、成员权限与操作审计。",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "security-reporting"
+      ],
+      "trust": "community",
+      "riskLevel": "medium",
+      "manifestPath": "plugins/webuis/vuln_ops/manifest.json"
+    },
+    {
+      "id": "vuln-ops-scene",
+      "type": "component",
+      "name": "漏洞运营",
+      "nameCn": "漏洞运营",
+      "description": "漏洞台账、资产目录、整改复测、成员权限与操作审计。",
+      "descriptionCn": "漏洞台账、资产目录、整改复测、成员权限与操作审计。",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "security-reporting"
+      ],
+      "trust": "community",
+      "riskLevel": "medium",
+      "manifestPath": "plugins/components/vuln-ops-scene/manifest.json"
+    },
+    {
+      "id": "incident_response",
+      "type": "webui",
+      "name": "应急响应",
+      "nameCn": "应急响应",
+      "description": "告警下发、日志关联、远程调查、样本分析与证据报告",
+      "descriptionCn": "告警下发、日志关联、远程调查、样本分析与证据报告",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "incident-response"
+      ],
+      "trust": "community",
+      "riskLevel": "high",
+      "manifestPath": "plugins/webuis/incident_response/manifest.json"
+    },
+    {
+      "id": "incident-response-scene",
+      "type": "component",
+      "name": "应急响应",
+      "nameCn": "应急响应",
+      "description": "告警下发、日志关联、远程调查、样本分析与证据报告",
+      "descriptionCn": "告警下发、日志关联、远程调查、样本分析与证据报告",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "incident-response"
+      ],
+      "trust": "community",
+      "riskLevel": "high",
+      "manifestPath": "plugins/components/incident-response-scene/manifest.json"
+    },
+    {
+      "id": "threat_intelligence",
+      "type": "webui",
+      "name": "威胁情报",
+      "nameCn": "威胁情报",
+      "description": "漏洞情报、资产影响与核实整改闭环",
+      "descriptionCn": "漏洞情报、资产影响与核实整改闭环",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "security-reporting"
+      ],
+      "trust": "community",
+      "riskLevel": "medium",
+      "manifestPath": "plugins/webuis/threat_intelligence/manifest.json"
+    },
+    {
+      "id": "threat-intelligence-scene",
+      "type": "component",
+      "name": "威胁情报",
+      "nameCn": "威胁情报",
+      "description": "漏洞情报、资产影响与核实整改闭环",
+      "descriptionCn": "漏洞情报、资产影响与核实整改闭环",
+      "version": "1.0.0",
+      "category": "workflow-automation",
+      "tags": [
+        "integration"
+      ],
+      "useCases": [
+        "security-reporting"
+      ],
+      "trust": "community",
+      "riskLevel": "medium",
+      "manifestPath": "plugins/components/threat-intelligence-scene/manifest.json"
+    }
+  ]
+}

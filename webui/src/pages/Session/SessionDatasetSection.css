@@ -1,0 +1,56 @@
+.session-knowledge {
+  padding: 10px 12px 12px;
+  background: rgb(var(--ui-surface));
+  color: rgb(var(--ui-secondary));
+  font-size: 13px;
+}
+
+.session-knowledge svg { flex-shrink: 0; stroke-width: 1.65; }
+.session-knowledge-heading { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.session-knowledge-heading h3 { margin: 0; }
+.session-knowledge-heading > button { margin-left: auto; width: 24px; height: 20px; }
+.session-knowledge-hint { margin: 0 0 12px; color: rgb(var(--ui-muted)); font-size: 12px; line-height: 1.5; }
+.session-knowledge-cards { margin: 0; padding: 0; list-style: none; }
+.session-knowledge-card { display: flex; align-items: center; gap: 12px; margin-bottom: 11px; padding: 10px 12px; border: 1px solid rgb(var(--ui-border)); border-radius: 10px; background: rgb(var(--ui-surface)); }
+.session-knowledge-card-body { min-width: 0; flex: 1; }
+.session-knowledge-card-body strong { display: block; overflow: hidden; color: rgb(var(--ui-text)); font-size: 14px; font-weight: 500; line-height: 1.4; text-overflow: ellipsis; white-space: nowrap; }
+.session-knowledge-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; color: rgb(var(--ui-muted)); font-size: 12px; line-height: 1.4; }
+.session-knowledge-saved { display: inline-flex; align-items: center; gap: 4px; padding: 2px 5px; border-radius: 5px; background: #edf7f1; color: #20765b; font-size: 12px; }
+.session-knowledge-saved svg { width: 12px; height: 12px; }
+.session-knowledge-icon-button { display: inline-flex; width: 30px; height: 30px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 7px; color: rgb(var(--ui-secondary)); }
+.session-knowledge-icon-button svg { width: 16px; height: 16px; }
+.session-knowledge-icon-button:hover { background: rgb(var(--ui-hover)); color: rgb(var(--ui-text)); }
+.session-knowledge-icon-button:disabled { cursor: default; opacity: .5; }
+.session-knowledge-button { display: inline-flex; min-height: 33px; align-items: center; justify-content: center; gap: 7px; padding: 6px 10px; border: 1px solid rgb(var(--ui-control)); border-radius: 8px; background: rgb(var(--ui-surface)); color: rgb(var(--ui-text)); font-size: 13px; font-weight: 500; line-height: 1.4; }
+.session-knowledge-button svg { width: 17px; height: 17px; }
+.session-knowledge-button:hover { background: rgb(var(--ui-hover)); }
+.session-knowledge-button:disabled { cursor: default; opacity: .5; }
+.session-knowledge-button.is-primary { border-color: rgb(var(--ui-action)); background: rgb(var(--ui-action)); color: rgb(var(--ui-on-action)); }
+.session-knowledge-button.is-primary:hover { background: rgb(var(--ui-action) / .9); }
+.session-knowledge-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 11px; margin: 16px 0; }
+.session-knowledge-manage { display: inline-flex; align-items: center; gap: 7px; color: rgb(var(--ui-secondary)); font-size: 13px; text-decoration: none; }
+.session-knowledge-manage svg { width: 15px; height: 15px; }
+.session-knowledge-manage:hover { text-decoration: underline; }
+.session-knowledge-empty { padding: 12px; border: 0; border-radius: 10px; color: rgb(var(--ui-muted)); font-size: 12px; line-height: 1.5; text-align: center; }
+.session-knowledge-message { margin: 0 0 12px; color: rgb(var(--ui-secondary)); font-size: 12px; line-height: 1.5; }
+.session-knowledge-message[role="alert"] { color: #dc2626; overflow-wrap: anywhere; }
+.session-knowledge dialog { width: min(530px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); border-color: rgb(var(--ui-border)); border-radius: 14px; background: rgb(var(--ui-surface)); box-shadow: 0 24px 90px rgb(0 0 0 / .12); }
+.session-knowledge dialog::backdrop { background: rgb(0 0 0 / .28); backdrop-filter: blur(2px); }
+.session-knowledge-picker { background: rgb(var(--ui-surface)); color: rgb(var(--ui-text)); }
+.session-knowledge-options { display: flex; max-height: 280px; flex-direction: column; gap: 5px; overflow-y: auto; }
+.session-knowledge-choice { display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid transparent; border-radius: 8px; font-size: 13px; line-height: 1.4; }
+.session-knowledge-choice.is-selected { border-color: rgb(var(--ui-control)); background: rgb(var(--ui-selected)); }
+.session-knowledge-choice > input { width: 15px; height: 15px; flex-shrink: 0; accent-color: rgb(var(--ui-action)); }
+.session-knowledge-choice-name { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.session-knowledge-choice > small { color: rgb(var(--ui-muted)); font-size: 12px; }
+.session-knowledge-choice.is-selected > small { color: rgb(var(--ui-secondary)); }
+.session-knowledge-picker-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; padding-top: 12px; border-top: 1px solid rgb(var(--ui-border)); }
+.session-knowledge button:focus-visible, .session-knowledge a:focus-visible, .session-knowledge input:focus-visible { outline: 2px solid rgb(var(--ui-focus)); outline-offset: 2px; }
+
+.dark .session-knowledge-saved { background: #294d3f; color: #a3d9bf; }
+.dark .session-knowledge-message[role="alert"] { color: #fda4af; }
+
+@media (max-width: 540px) {
+  .session-knowledge-card { padding: 12px 10px; }
+  .session-knowledge-choice { flex-wrap: wrap; }
+}
