@@ -1,0 +1,52 @@
+routes:
+  - method: GET
+    path: /summary
+    handler: handlers.get_summary
+    timeoutMs: 15000
+
+  - method: GET
+    path: /events
+    handler: handlers.list_events
+    timeoutMs: 15000
+
+  - method: GET
+    path: /events/detail
+    handler: handlers.get_event_detail
+    timeoutMs: 15000
+
+  - method: POST
+    path: /feedback
+    handler: handlers.submit_feedback
+    timeoutMs: 60000
+
+  - method: POST
+    path: /ignore
+    handler: handlers.ignore_event
+    timeoutMs: 15000
+
+  - method: POST
+    path: /recheck
+    handler: handlers.recheck_event
+    timeoutMs: 90000
+
+  - method: POST
+    path: /triage-next
+    handler: handlers.triage_next
+    timeoutMs: 90000
+
+  - method: GET
+    path: /feishu/status
+    handler: handlers.get_feishu_status
+    timeoutMs: 20000
+
+  - method: POST
+    path: /feishu/config
+    handler: handlers.save_feishu_config
+    timeoutMs: 15000
+
+  - method: POST
+    path: /feishu/push
+    handler: handlers.push_feishu_card
+    timeoutMs: 60000
+
+secrets: []

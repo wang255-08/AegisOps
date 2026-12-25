@@ -1,5 +1,19 @@
 # Local runtime and credentials
-runtime/
+runtime/*
+!runtime/plugins/
+runtime/plugins/*
+!runtime/plugins/contracts/
+runtime/plugins/contracts/*
+!runtime/plugins/contracts/webui/
+runtime/plugins/contracts/webui/*
+!runtime/plugins/contracts/webui/ti-oncall-workbench/
+runtime/plugins/contracts/webui/ti-oncall-workbench/dist/
+!runtime/data/
+runtime/data/*
+!runtime/data/ti-learning/
+runtime/data/ti-learning/*
+!runtime/data/ti-learning/*.py
+!runtime/data/ti-learning/*.sql
 /_runtime/
 .env
 .env.*

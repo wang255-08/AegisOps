@@ -1,0 +1,11 @@
+{
+  "id": "ti-oncall-workbench",
+  "title": "值班研判台",
+  "route": "/contracts/webui/ti-oncall-workbench",
+  "icon": "ShieldAlert",
+  "order": 100,
+  "enabled": true,
+  "placement": "home.after",
+  "entry": "src/index.tsx",
+  "updatedAt": 1798186200000
+}
